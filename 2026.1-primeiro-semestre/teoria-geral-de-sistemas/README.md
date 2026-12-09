@@ -84,3 +84,12 @@ O projeto permitiu exercitar a identificação de um problema, a decomposição 
 
 ---
 *Portfólio acadêmico em construção. Este README resume o relatório do projeto e não substitui o documento entregue à disciplina.*
+
+
+## Histórico de prototipação
+
+[Figma Make — primeira versão](https://www.figma.com/make/Uaz4IRjzNbZI4GIZkiydps/Make-it-work?t=utCL7urkXAIBx8uj-20&fullscreen=1)
+
+[Figma Design — versão entregue](https://www.figma.com/proto/EKdirzaID11X6L65PKRHMT/New-design-file--Community-?node-id=382-15&t=HyuoiROZXHk1ozIO-1)
+
+[Diário de bordo e histórico técnico](https://github.com/beatriz-nunes-santos/AgroConecta/blob/main/docs/DIARIO-DE-BORDO.md).
