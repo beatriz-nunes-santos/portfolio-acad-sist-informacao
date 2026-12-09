@@ -56,7 +56,7 @@ A análise também aponta a importância de compreender as relações entre os m
 
 > **Escopo correto:** este trabalho é um protótipo acadêmico e uma modelagem conceitual. Não deve ser apresentado como aplicativo implementado, implantado ou em operação.
 
-## 7. Equipe e créditos
+## 7. Autoria e créditos acadêmicos
 
 Trabalho realizado em equipe por:
 
@@ -64,7 +64,9 @@ Trabalho realizado em equipe por:
 - Cezar Augusto Ribeiro do Nascimento
 - Maria Raissa Santos Silva
 
-As contribuições individuais devem ser descritas de forma fiel à participação de cada integrante. O projeto e seus resultados são apresentados como trabalho em grupo.
+Conforme relato de Beatriz Nunes dos Santos, ela idealizou o AgroConecta e realizou a concepção, modelagem, definição de funcionalidades, prototipação e documentação. Cezar Augusto Ribeiro do Nascimento e Maria Raissa Santos Silva participaram das respostas ao questionário acadêmico solicitado pelo professor. A entrega original foi em grupo e seus créditos são preservados.
+
+[Acessar repositório oficial do projeto](https://github.com/beatriz-nunes-santos/AgroConecta) · [Autoria](https://github.com/beatriz-nunes-santos/AgroConecta/blob/main/AUTORIA.md) · [Contribuições](https://github.com/beatriz-nunes-santos/AgroConecta/blob/main/docs/CONTRIBUICOES.md).
 
 ## 8. Ferramentas e uso de inteligência artificial
 
