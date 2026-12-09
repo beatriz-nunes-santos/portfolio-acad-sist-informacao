@@ -34,6 +34,10 @@ Aqui serão organizados projetos, exercícios selecionados, relatórios e regist
 - **Exercícios de programação:** atividades de matrizes, estruturas e alocação dinâmica em C, em Técnicas de Programação II.
 - **Algoritmo de Dijkstra:** atividade em vídeo/apresentação sobre grafos. A disciplina correspondente será confirmada antes de classificar o trabalho.
 
+## Certificações e formação complementar
+
+- [Manutenção de Computadores: hardware, software e evolução — IFRS, 20 horas](certificacoes/README.md)
+
 ## Como os trabalhos serão documentados
 
 Cada atividade deverá informar:
