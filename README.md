@@ -29,7 +29,7 @@ Aqui serão organizados projetos, exercícios selecionados, relatórios e regist
 
 ## Projetos e atividades em destaque
 
-- **AgroConecta:** projeto acadêmico desenvolvido no contexto de Teoria Geral de Sistemas. A documentação deve distinguir o protótipo das funcionalidades efetivamente implementadas.
+- **[AgroConecta](https://github.com/beatriz-nunes-santos/AgroConecta):** projeto idealizado e desenvolvido conceitualmente por Beatriz Nunes dos Santos, conforme seu relato, no contexto de Teoria Geral de Sistemas. A entrega acadêmica foi em grupo; os demais integrantes contribuíram com o questionário. Trata-se de protótipo, não de software funcional. [Autoria e histórico](https://github.com/beatriz-nunes-santos/AgroConecta/blob/main/AUTORIA.md).
 - **Sistema de Cadastro de Alunos em C:** projeto escrito relacionado a Técnicas de Programação I.
 - **Exercícios de programação:** atividades de matrizes, estruturas e alocação dinâmica em C, em Técnicas de Programação II.
 - **Algoritmo de Dijkstra:** atividade em vídeo/apresentação sobre grafos. A disciplina correspondente será confirmada antes de classificar o trabalho.
